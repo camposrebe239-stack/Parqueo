@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <input type="checkbox" id="chk" aria-hidden="true">
+
+    <div class="login">
+      <form>
+        <h2>Iniciar Sesión</h2>
+        <input type="text" name="usuario" placeholder="Usuario" required>
+        <input type="password" name="password" placeholder="Contraseña" required>
+        <button type="button" onclick="login(event)">Iniciar sesión</button>
+        <p class="toggle-text">¿No tienes cuenta? <label for="chk">Regístrate</label></p>
+      </form>
+    </div>
+
+    <div class="hola">
+      <div class="mensaje">
+        <h2>¡Hola!</h2>
+        <p>Regístrate con tus datos personales para usar todas las funciones del sitio</p>
+      </div>
+    </div>
+
+    <div class="registro">
+      <form>
+        <h2>Registrarse</h2>
+        <input type="text" name="nombre" placeholder="Nombre" required>
+        <input type="text" name="apellido1" placeholder="Apellido 1" required>
+        <input type="text" name="apellido2" placeholder="Apellido 2" required>
+        <input type="text" name="id" placeholder="ID" required>
+        <input type="tel" name="cel" placeholder="Teléfono" required>
+        <input type="email" name="email" placeholder="Correo" required>
+        <input type="password" name="password" placeholder="Contraseña" required>
+        <button type="button" onclick="registrar(event)">Crear cuenta</button>
+        <p class="toggle-text">¿Ya tienes cuenta? <label for="chk">Inicia sesión</label></p>
+      </form>
+    </div>
+
+    <div class="bienvenida">
+      <div class="mensaje">
+        <h2>¡Bienvenido!</h2>
+        <p>Ingresa tus datos personales para usar todas las funciones del sitio</p>
+      </div>
+    </div>
+  </div>
+
+  <script src="idb.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,292 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #4a00e0, #8e2de2);
+  color: #fff;
+  padding: 20px;
+}
+
+/* HEADER */
+.header {
+  background: rgba(255, 255, 255, 0.15);
+  padding: 15px;
+  border-radius: 15px;
+  margin-bottom: 25px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.3);
+}
+
+#logout {
+  padding: 8px 14px;
+  background: #fff;
+  color: #4a00e0;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+}
+#logout:hover { background: #4a00e0; color: #fff; }
+
+.contenedor {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 25px;
+}
+
+/* BLOQUES */
+.bloque {
+  background: rgba(255,255,255,0.12);
+  padding: 15px;
+  border-radius: 15px;
+  box-shadow: 0 4px 18px rgba(0,0,0,0.25);
+}
+
+.titulo-seccion {
+  font-size: 1.2rem;
+  margin-bottom: 10px;
+}
+
+/* ESPACIOS */
+.sector {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.espacio {
+  padding: 10px;
+  background: rgba(255,255,255,0.20);
+  border-radius: 12px;
+  text-align: left;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.espacio:hover { transform: scale(1.05); }
+
+.ocupado {
+  background: rgba(255,60,60,0.85) !important;
+}
+
+/* MODAL */
+.modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,.6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.modal-content {
+  background: rgba(255,255,255,0.15);
+  padding: 20px;
+  border-radius: 15px;
+  width: 340px;
+  box-shadow: 0 0 20px black;
+}
+
+.cerrar {
+  margin-top: 10px;
+  width: 100%;
+  padding: 10px;
+  border: none;
+  background: #ef4444;
+  color: #fff;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.oculto { display: none; }
+/* --- NUEVO ESTILO PARA QUE SE VEA COMO CHIP / CÁPSULAS --- */
+
+.header {
+    background: linear-gradient(135deg, #5b23e6, #8e2de2) !important;
+    padding: 25px;
+    border-radius: 25px;
+    box-shadow: 0 6px 25px rgba(0,0,0,0.35);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header h1 {
+    font-size: 2.2rem;
+    font-weight: 700;
+    color: #fff;
+    text-shadow: 0 0 8px rgba(0,0,0,0.25);
+    margin-right: 30px;
+}
+
+/* Contenedor de datos */
+.info {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+/* Cada dato (Fecha:, Disponibles:, Usuario…) */
+.info p {
+    background: rgba(255,255,255,0.12);
+    padding: 8px 18px;
+    border-radius: 25px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.25);
+    backdrop-filter: blur(8px);
+    font-size: 0.95rem;
+    color: #fff;
+    border: 1px solid rgba(255,255,255,0.15);
+}
+
+/* Botón Cerrar Sesión como chip */
+#logout {
+    background: rgba(255,255,255,0.18);
+    padding: 10px 20px;
+    border-radius: 25px;
+    border: 1px solid rgba(255,255,255,0.2);
+    color: #fff;
+    cursor: pointer;
+    font-weight: bold;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+    transition: 0.3s;
+}
+
+#logout:hover {
+    background: #fff;
+    color: #4a00e0;
+    transform: scale(1.05);
+}
+
+/* Evita que los textos se peguen demasiado */
+.info strong {
+    margin-right: 3px;
+}
+/* ============================
+   ESTILO MODAL MEJORADO
+   ============================ */
+
+.modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.55);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.modal-content {
+    background: rgba(255,255,255,0.18);
+    backdrop-filter: blur(12px);
+    padding: 30px;
+    width: 360px;
+    border-radius: 18px;
+    text-align: center;
+    color: #fff;
+    box-shadow: 0 8px 30px rgba(0,0,0,0.3);
+    animation: pop 0.25s ease;
+}
+
+/* Animación suave */
+@keyframes pop {
+    from { transform: scale(0.85); opacity: 0; }
+    to { transform: scale(1); opacity: 1; }
+}
+
+/* TÍTULO */
+#modal-title {
+    font-size: 1.6rem;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+/* CONTENEDOR FORM */
+#form-entrada label,
+#form-salida label {
+    font-weight: 600;
+    font-size: 1rem;
+    display: block;
+    margin-bottom: 6px;
+}
+
+/* INPUT */
+#form-entrada input[type="text"] {
+    width: 100%;
+    padding: 10px 12px;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+    margin-bottom: 12px;
+    background: rgba(255,255,255,0.35);
+    color: #000;
+    font-weight: 600;
+}
+
+/* CHECKBOX Y TEXTO */
+#form-entrada input[type="checkbox"] {
+    transform: scale(1.3);
+    margin-right: 6px;
+}
+
+#form-entrada label[for="mensual"],
+#form-entrada label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+/* BOTÓN GUARDAR */
+#btn-guardar,
+#btn-salir {
+    width: 100%;
+    padding: 12px;
+    background: #4caf50;
+    color: #fff;
+    border: none;
+    border-radius: 12px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: 0.25s ease;
+}
+
+#btn-guardar:hover,
+#btn-salir:hover {
+    transform: scale(1.05);
+    background: #43a047;
+}
+
+/* BOTÓN CERRAR */
+.cerrar {
+    margin-top: 15px !important;
+    background: #e53935 !important;
+    padding: 12px;
+    border: none;
+    width: 100%;
+    border-radius: 12px;
+    font-weight: bold;
+    cursor: pointer;
+    color: #fff;
+    font-size: 1.05rem;
+    transition: 0.25s ease;
+}
+
+.cerrar:hover {
+    transform: scale(1.05);
+    background: #c62828 !important;
+}
+
+/* Asegura que el modal realmente se oculte */
+.oculto {
+    display: none !important;
+}

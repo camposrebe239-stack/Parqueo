@@ -1,0 +1,266 @@
+/* ===== RESETEO BÁSICO ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #4a00e0, #8e2de2);
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* ===== CONTENEDOR PRINCIPAL ===== */
+.container {
+  position: relative;
+  width: 850px;
+  height: 550px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 30px;
+  backdrop-filter: blur(15px);
+  box-shadow: 0 0 30px rgba(0, 0, 0, 0.3);
+  overflow: hidden;
+  transition: 0.6s ease-in-out;
+}
+
+/* Ocultar checkbox */
+#chk {
+  display: none;
+}
+
+/* ===== FORMULARIOS ===== */
+.login,
+.registro {
+  position: absolute;
+  width: 50%;
+  height: 100%;
+  background: transparent;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: all 0.8s ease-in-out;
+}
+
+/* ===== LOGIN ===== */
+.login form,
+.registro form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 75%;
+}
+
+.login h2,
+.registro h2 {
+  color: #fff;
+  margin-bottom: 20px;
+  font-size: 2rem;
+}
+
+/* Inputs */
+input {
+  width: 100%;
+  padding: 12px;
+  margin: 8px 0;
+  border: none;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.2);
+  color: #fff;
+  font-size: 1rem;
+  outline: none;
+}
+
+input::placeholder {
+  color: rgba(255, 255, 255, 0.8);
+}
+
+/* Botones */
+button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 10px;
+  background: #fff;
+  color: #4a00e0;
+  font-weight: bold;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+button:hover {
+  background: #4a00e0;
+  color: #fff;
+  transform: scale(1.05);
+}
+
+/* Texto alternar */
+.toggle-text {
+  margin-top: 15px;
+  color: #fff;
+  font-size: 0.9rem;
+}
+
+.toggle-text label {
+  color: #ffd700;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+/* ===== PANEL DE MENSAJES ===== */
+.bienvenida,
+.hola {
+  position: absolute;
+  top: 0;
+  width: 50%;
+  height: 100%;
+  background: linear-gradient(135deg, #4a00e0, #8e2de2);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  transition: all 0.8s ease-in-out;
+}
+
+.mensaje {
+  color: #fff;
+  padding: 40px;
+}
+
+.mensaje h2 {
+  font-size: 2rem;
+  margin-bottom: 10px;
+}
+
+.mensaje p {
+  font-size: 1rem;
+  margin-bottom: 20px;
+}
+
+.boton {
+  display: inline-block;
+  padding: 10px 25px;
+  background: #fff;
+  color: #4a00e0;
+  border-radius: 25px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.boton:hover {
+  background: #4a00e0;
+  color: #fff;
+  transform: scale(1.05);
+}
+
+/* ===== POSICIONES ===== */
+.login {
+  left: 0;
+  z-index: 2;
+}
+
+.bienvenida {
+  right: 0;
+}
+
+.registro {
+  right: 0;
+  opacity: 0;
+  z-index: 1;
+}
+
+.hola {
+  left: 0;
+}
+
+/* ===== EFECTO DE CAMBIO (Checkbox activado) ===== */
+#chk:checked ~ .login {
+  transform: translateX(-100%);
+  opacity: 0;
+  z-index: 1;
+}
+
+#chk:checked ~ .registro {
+  transform: translateX(0%);
+  opacity: 1;
+  z-index: 2;
+}
+
+#chk:checked ~ .bienvenida {
+  transform: translateX(-100%);
+  opacity: 0;
+}
+
+#chk:checked ~ .hola {
+  transform: translateX(0%);
+  opacity: 1;
+}
+
+/* ===== ESTADO INICIAL ===== */
+.login {
+  left: 0;
+  transform: translateX(0%);
+  opacity: 1;
+  z-index: 2;
+}
+
+.registro {
+  right: 0;
+  transform: translateX(100%);
+  opacity: 0;
+  z-index: 1;
+}
+
+.bienvenida {
+  right: 0;
+  transform: translateX(0%);
+  opacity: 1;
+}
+
+.hola {
+  left: 0;
+  transform: translateX(-100%);
+  opacity: 0;
+}
+
+/* ===== TRANSICIÓN SUAVE ===== */
+.login,
+.registro,
+.bienvenida,
+.hola {
+  transition: all 0.8s ease-in-out;
+}
+
+/* ===== RESPONSIVO ===== */
+@media (max-width: 850px) {
+  .container {
+    width: 90%;
+    height: auto;
+    flex-direction: column;
+  }
+
+  .login,
+  .registro,
+  .bienvenida,
+  .hola {
+    position: relative;
+    width: 100%;
+    height: auto;
+    transform: none !important;
+    opacity: 1 !important;
+  }
+
+  .mensaje {
+    padding: 20px;
+  }
+
+  input, button {
+    font-size: 0.95rem;
+  }
+}
+

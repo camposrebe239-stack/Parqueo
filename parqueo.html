@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Parqueo RBK</title>
+  <link rel="stylesheet" href="parquin.css">
+</head>
+<body>
+
+  <header class="header">
+    <h1 style="text-align: center;"> Parqueo RBk </h1>
+    <div class="info">
+      <p><strong>Fecha:</strong> <span id="fecha"></span></p>
+      <p><strong>Disponibles:</strong> <span id="disponibles"></span></p>
+      <p><strong>Ocupados:</strong> <span id="ocupados"></span></p>
+      <p><strong>Usuario:</strong> <span id="user"></span></p>
+      <button id="logout">Cerrar sesión</button>
+    </div>
+  </header>
+
+  <main class="contenedor">
+
+    <!-- IZQUIERDA -->
+    <section class="bloque">
+      <h3 class="titulo-seccion">🔵 Izquierda (i-)</h3>
+      <div class="sector">
+        <div class="espacio" data-code="i-01">i-01<br>Libre</div>
+        <div class="espacio" data-code="i-02">i-02<br>Libre</div>
+        <div class="espacio" data-code="i-03">i-03<br>Libre</div>
+        <div class="espacio" data-code="i-04">i-04<br>Libre</div>
+        <div class="espacio" data-code="i-05">i-05<br>Libre</div>
+        <div class="espacio" data-code="i-06">i-06<br>Libre</div>
+      </div>
+    </section>
+
+    <!-- CENTRAL -->
+    <section class="bloque">
+      <h3 class="titulo-seccion">🟢 Central (c-)</h3>
+      <div class="sector">
+        <div class="espacio" data-code="c-01">c-01<br>Libre</div>
+        <div class="espacio" data-code="c-02">c-02<br>Libre</div>
+        <div class="espacio" data-code="c-03">c-03<br>Libre</div>
+        <div class="espacio" data-code="c-04">c-04<br>Libre</div>
+        <div class="espacio" data-code="c-05">c-05<br>Libre</div>
+        <div class="espacio" data-code="c-06">c-06<br>Libre</div>
+        <div class="espacio" data-code="c-07">c-07<br>Libre</div>
+        <div class="espacio" data-code="c-08">c-08<br>Libre</div>
+      </div>
+    </section>
+
+    <!-- DERECHA -->
+    <section class="bloque">
+      <h3 class="titulo-seccion">🟣 Derecha (d-)</h3>
+      <div class="sector">
+        <div class="espacio" data-code="d-01">d-01<br>Libre</div>
+        <div class="espacio" data-code="d-02">d-02<br>Libre</div>
+        <div class="espacio" data-code="d-03">d-03<br>Libre</div>
+        <div class="espacio" data-code="d-04">d-04<br>Libre</div>
+        <div class="espacio" data-code="d-05">d-05<br>Libre</div>
+        <div class="espacio" data-code="d-06">d-06<br>Libre</div>
+      </div>
+    </section>
+
+    <!-- FONDO -->
+    <section class="bloque">
+      <h3 class="titulo-seccion">🟠 Fondo (f-)</h3>
+      <div class="sector">
+        <div class="espacio" data-code="f-01">f-01<br>Libre</div>
+        <div class="espacio" data-code="f-02">f-02<br>Libre</div>
+        <div class="espacio" data-code="f-03">f-03<br>Libre</div>
+        <div class="espacio" data-code="f-04">f-04<br>Libre</div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Modal -->
+  <div id="modal" class="modal oculto">
+    <div class="modal-content">
+      <h2 id="modal-title"></h2>
+
+      <div id="form-entrada">
+        <label>Placa</label>
+        <input type="text" id="placa">
+        <label><input type="checkbox" id="mensual"> Cliente mensual</label>
+        <button id="btn-guardar">Guardar</button>
+      </div>
+
+      <div id="form-salida" class="oculto">
+        <p id="detalle-salida"></p>
+        <button id="btn-salir">Registrar salida</button>
+      </div>
+
+      <button id="cerrarModal" class="cerrar">Cerrar</button>
+    </div>
+  </div>
+
+  <script src="parqueo.js"></script>
+
+</body>
+</html>
